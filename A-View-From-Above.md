@@ -6,7 +6,7 @@ In 'A Very Short Introduction', Sentence-Crusher was described as a game which p
 
 Figure 1. Server client diagram
 
-It should be noted that Sentence-Crusher can be run off-line as a stand-alone game, but, in order to record and store player scores, the game has to be connected to the web server. This choice was made to simplify the design. In further development, it may be possible to allow the game to store player scores locally and then synchronise local data later with data stored on the web server. This will allow a player to play off-line and still have scores recorded on the web server.
+It should be noted that Sentence-Crusher can be run off-line as a stand-alone game, but, in order to save player scores, the game has to be connected to the web server. This choice was made to simplify the design. In further development, it may be possible to allow the game to save player scores locally and then synchronise local data later with data stored on the web server. This will allow a player to play off-line and still have scores saved on the web server.
 
 ## 1. The Game
 
