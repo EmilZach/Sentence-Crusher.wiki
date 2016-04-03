@@ -38,7 +38,7 @@ It should be noted that Sentence-Crusher can be run off-line as a stand-alone ga
 * Sorted list of top 10 scores in descending order
 * Sorted list of top 100 scores in descending order
 * Sorted list of all scores in descending order
-* Sorted list of scores for a particular player
+* Sorted list of all scores for a particular player
 
 ### 2.0.3 Pseudo Code
 
