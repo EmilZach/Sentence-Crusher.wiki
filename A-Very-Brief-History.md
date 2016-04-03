@@ -1,0 +1,3 @@
+### In The Very Beginning
+
+A small group of enthusiastic programming students are learning to code using python. They are given a class assignment. The challenge is to design a simple game where scores can be posted to a web server... TO BE CONTINUED...
