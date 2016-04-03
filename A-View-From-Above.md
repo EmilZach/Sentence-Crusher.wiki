@@ -6,4 +6,4 @@ In the Intro, Sentence Crusher was described as a game which posts player scores
 
 Figure 1. Server client diagram
 
-Sentence Crusher can be run as a stand-alone game, but, in order to record and store player scores, the game has to connect and post scores to the web server. This choice was made to simplify the design. Another possibility that can be considered further down the line is to allow the game to store player scores locally and then synchronise local data with data stored on the web server.
+It should be noted that Sentence Crusher can be run off-line as a stand-alone game, but, in order to record and store player scores, the game has to be connected to the web server. This choice was made to simplify the design. In further development, it may be possible to allow the game to store player scores locally and then synchronise local data later with data stored on the web server. This will allow a player to play off-line and still have scores recorded on the web server.
