@@ -10,8 +10,8 @@ It should be noted that Sentence-Crusher can be run off-line as a stand-alone ga
 
 ### 1. The Game
 
-An explanation of the game.
+An explanation of the game. Pseudo code. Flow chart.
 
 ### 2. The Web Server
 
-An explanation of the server.
+An explanation of the server. Pseudo code. Flow chart.
