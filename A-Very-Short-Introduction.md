@@ -2,7 +2,7 @@
 
 Sentence-Crusher is a game that tests typing skills.  
 
-The game also posts player scores to a web server where player rankings can be viewed through a browser.  
+The game also saves player scores to a web server where player rankings can be viewed through a browser.  
 
 ### How does the game work?
 
