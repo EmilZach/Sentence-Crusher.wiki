@@ -1,5 +1,3 @@
-## Welcome to the Sentence-Crusher wiki!  
-
 ### What is Sentence-Crusher?  
 
 Sentence-Crusher is a game that tests typing skills.  
