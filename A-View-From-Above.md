@@ -27,24 +27,24 @@ It should be noted that Sentence-Crusher can be run off-line as a stand-alone ga
 
 ## 2. The Web Server
 
-### 2.1 About the Web Server
+### 2.0.1 About the Web Server
 
 * Scores are received from a game client.
 * Scores are saved in data storage.
 * Scores are retrieved from data storage and rendered for viewing in HTML webpages.
 
-### 2.2 HTML Webpage Views
+### 2.0.2 HTML Webpage Views
 
 * Sorted list of top 10 scores in descending order
 * Sorted list of top 100 scores in descending order
 * Sorted list of all scores in descending order
 * Sorted list of scores for a particular player
 
-### 2.3 Pseudo Code
+### 2.0.3 Pseudo Code
 
 
 
-### 2.4 Flow Chart
+### 2.0.4 Flow Chart
 
 
 
