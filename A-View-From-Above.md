@@ -10,11 +10,35 @@ It should be noted that Sentence-Crusher can be run off-line as a stand-alone ga
 
 ## 1. The Game
 
-An explanation of the game. Pseudo code. Flow chart.
+### 1.1 About the Game
+
+* Sentence-Crusher is a game that tests typing skills.
+* Points are deducted for typos (typing mistakes), and, for the length of time taken to complete the task.
+* Scores are saved to a web server. 
+
+### 1.2 Pseudo Code
+
+
+
+### 1.3 Flow Chart
+
+
 
 ## 2. The Web Server
 
-An explanation of the server. Pseudo code. Flow chart.
+### 2.1 About the Web Server
+
+* Scores are received from a game client.
+* Scores are saved in data storage.
+* Scores are retrieved from data storage and rendered for viewing in HTML webpages.
+
+### 2.2 Pseudo Code
+
+
+
+### 2.3 Flow Chart
+
+
 
 ### 2.1 The App Server
 
